@@ -1,0 +1,91 @@
+ body {
+            background: linear-gradient(135deg, #e0f2fe 0%, #fae8ff 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+            color: #333;
+        }
+        .builder-container {
+            max-width: 700px;
+            margin: 30px auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(56, 189, 248, 0.2);
+            border: 2px solid #f472b6;
+        }
+        h2 {
+            color: #db2777;
+            text-align: center;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #db2777;
+        }
+        input[type="text"],
+        input[type="number"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #fbcfe8;
+            border-radius: 10px;
+            font-size: 14px;
+            box-sizing: border-box;
+            outline: none;
+        }
+        input[type="text"]:focus, 
+        input[type="number"]:focus,
+        textarea:focus {
+            border-color: #ec4899;
+        }
+        .question-block {
+            background: #fdf2f8;
+            padding: 20px;
+            border-radius: 14px;
+            border-left: 5px solid #ec4899;
+            margin-bottom: 20px;
+        }
+        .option-row {
+            margin-bottom: 10px;
+        }
+        .btn {
+            background: linear-gradient(135deg, #ec4899, #0284c7);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            border-radius: 20px;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(236, 72, 153, 0.3);
+        }
+        .btn:hover {
+            opacity: 0.9;
+        }
+        .btn-secondary {
+            background: #0284c7;
+            margin-right: 10px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 14px;
+            font-size: 16px;
+        }
+
+        .q-correct {
+            width: 120px;
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .back-link a {
+            color: #0284c7;
+            text-decoration: none;
+        }

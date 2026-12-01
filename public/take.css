@@ -1,0 +1,87 @@
+    body {
+            background: linear-gradient(135deg, #e0f2fe 0%, #fae8ff 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+            color: #333;
+        }
+        .quiz-container {
+            max-width: 650px;
+            margin: 30px auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(56, 189, 248, 0.2);
+            border: 2px solid #f472b6;
+        }
+        h2 {
+            color: #db2777;
+            text-align: center;
+        }
+
+        .survey-desc {
+            text-align: center;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .question-block {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: #fdf2f8;
+            border-radius: 14px;
+            border-left: 4px solid #ec4899;
+        }
+
+        .radio-option {
+            display: block;
+            margin: 10px 0;
+            cursor: pointer;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #fbcfe8;
+            border-radius: 8px;
+            box-sizing: border-box;
+            outline: none;
+            margin-top: 8px;
+            font-size: 14px;
+        }
+        input[type="text"]:focus {
+            border-color: #ec4899;
+        }
+        .btn-submit {
+            background: linear-gradient(135deg, #ec4899, #0284c7);
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            display: block;
+            width: 100%;
+            box-shadow: 0 4px 15px rgba(236, 72, 153, 0.4);
+        }
+        .btn-submit:hover {
+            opacity: 0.9;
+        }
+        .result-box {
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            color: #0284c7;
+            margin-top: 20px;
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .back-link a {
+            color: #0284c7;
+            text-decoration: none;
+            font-weight: bold;
+        }
